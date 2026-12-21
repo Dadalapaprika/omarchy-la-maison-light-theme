@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21: wallpapers cycle in order
+
+- The wallpapers numbered 1 to 9 are now `01-` to `09-`, with their intros and loops, so Omarchy cycles them 01 to 12. It sorts names as text, so before this it went 1, 10, 11, 12, 2, 3 and so on.
+- If one of those nine was your current wallpaper, Omarchy can no longer find it by its old name: pick it again once with the background picker.
+- `iphone-panels/` keeps its names, because the iPhone widget loads those files by name.
+- Tested again on the new names: Omarchy's theme switch, its intro lookup (12 of 12 found) and `omarchy agent look theme` (no problems).
+
 ## 2026-12-21: moving backgrounds, solid windows, editor colours
 
 New
